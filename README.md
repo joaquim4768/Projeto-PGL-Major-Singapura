@@ -5,3 +5,5 @@ Projeto do IFPE da cadeira de Web I. Criação de um site de divulgação de um 
 Foram implementados conceitos como flexbox e grid-layout como principal forma de organização do layout do site.
 
 Utilizados também conceitos de animação utilizando :hover e transition.
+
+Link do Site:  https://joaquim4768.github.io/Projeto-PGL-Major-Singapura/
